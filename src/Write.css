@@ -1,0 +1,141 @@
+/* ---------------------------------- */
+/* 1. Container and Layout */
+/* ---------------------------------- */
+.write-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    font-family: 'Inter', sans-serif;
+}
+
+.write-form h2 {
+    font-size: 1.8em;
+    color: #333;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    width: 100%;
+    text-align: left;
+}
+
+/* ---------------------------------- */
+/* 1.5. Navigation Links */
+/* ---------------------------------- */
+.write-nav {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; /* 오른쪽 정렬 */
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.write-nav a {
+    text-decoration: none;
+    color: #4a90e2;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.write-nav a:hover {
+    background-color: #e6f0ff;
+}
+
+/* ---------------------------------- */
+/* 2. Input Fields (Textareas) */
+/* ---------------------------------- */
+.input-group {
+    width: 100%;
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+/* 제목 입력 필드 스타일 */
+.input-group.title-area textarea {
+    height: 40px; /* 제목은 한 줄로 */
+    resize: none; /* 크기 조절 방지 */
+    font-size: 1.2em;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* 내용 입력 필드 스타일 */
+.input-group.story-area textarea {
+    min-height: 300px; /* 내용 필드를 충분히 크게 */
+    resize: vertical; /* 세로로만 크기 조절 허용 */
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+.write-container textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.write-container textarea:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+    outline: none;
+}
+
+/* ---------------------------------- */
+/* 3. Action Buttons */
+/* ---------------------------------- */
+.button-group {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end; /* 버튼을 오른쪽으로 정렬 */
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.button-group button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+/* 등록 버튼 (주요 액션) */
+.button-group .register-button {
+    background-color: #2ecc71; /* 초록색 */
+    color: white;
+}
+
+.button-group .register-button:hover {
+    background-color: #27ae60;
+    transform: translateY(-1px);
+}
+
+/* 취소 버튼 (보조 액션) */
+.button-group .cancel-button {
+    background-color: #f1f3f5; /* 연한 회색 */
+    color: #666;
+    border: 1px solid #ccc;
+}
+
+.button-group .cancel-button:hover {
+    background-color: #e2e6e9;
+}

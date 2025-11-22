@@ -1,0 +1,123 @@
+/* ----------------------------------------------------------------------------------
+이 파일은 View.jsx에서 사용된 스타일을 참고용으로 분리한 파일입니다.
+실제 React 앱에서는 View.jsx 내의 <style> 태그에 포함되어 동작합니다.
+---------------------------------------------------------------------------------- */
+
+/* --- Global Container and Typography --- */
+.view-container {
+width: 90%;
+max-width: 900px;
+margin: 40px auto;
+padding: 30px;
+background-color: #ffffff;
+border-radius: 12px;
+box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+font-family: 'Inter', sans-serif;
+}
+
+/* --- Header Navigation Links --- */
+.header-nav {
+display: flex;
+gap: 15px;
+margin-bottom: 30px;
+padding-bottom: 15px;
+border-bottom: 1px solid #e0e0e0;
+}
+.header-nav a {
+text-decoration: none;
+color: #4a90e2;
+font-weight: 500;
+transition: color 0.2s;
+}
+.header-nav a:hover {
+color: #2c6eaf;
+}
+
+/* --- Post Content --- /
+.post-title {
+font-size: 2.2em;
+color: #2c3e50;
+margin-bottom: 15px;
+padding-bottom: 15px;
+border-bottom: 3px solid #4a90e2;
+word-break: keep-all;
+}
+.post-author {
+display: block;
+text-align: right;
+font-size: 0.95em;
+color: #7f8c8d;
+margin-bottom: 25px;
+font-weight: 500;
+}
+.post-story-wrapper {
+min-height: 200px;
+padding: 20px;
+margin-bottom: 30px;
+background-color: #f9fbfd;
+border: 1px solid #f0f4f8;
+border-radius: 8px;
+line-height: 1.8;
+color: #34495e;
+font-size: 1.05em;
+white-space: pre-wrap; / 내용 포맷 유지 */
+
+/* --- Action Buttons --- */
+.action-buttons {
+display: flex;
+justify-content: flex-end;
+gap: 10px;
+padding-top: 20px;
+border-top: 1px solid #e0e0e0;
+}
+.action-buttons button {
+padding: 10px 20px;
+border: none;
+border-radius: 6px;
+font-weight: bold;
+cursor: pointer;
+transition: background-color 0.2s, transform 0.1s;
+}
+.action-buttons .delete-button {
+background-color: #e74c3c;
+color: white;
+}
+.action-buttons .delete-button:hover {
+background-color: #c0392b;
+transform: translateY(-1px);
+}
+.action-buttons .edit-button {
+background-color: #3498db;
+color: white;
+}
+.action-buttons .edit-button:hover {
+background-color: #2980b9;
+transform: translateY(-1px);
+}
+
+/* --- Not Found State Styling --- */
+.not-found-container {
+text-align: center;
+padding: 50px;
+background-color: #fff0f0;
+border-radius: 10px;
+border: 1px dashed #e74c3c;
+}
+.not-found-message {
+font-size: 1.5em;
+color: #e74c3c;
+margin-bottom: 20px;
+font-weight: 700;
+}
+.back-button {
+padding: 10px 20px;
+background-color: #4a90e2;
+color: white;
+border: none;
+border-radius: 6px;
+cursor: pointer;
+transition: background-color 0.2s;
+}
+.back-button:hover {
+background-color: #3a79cc;
+}
